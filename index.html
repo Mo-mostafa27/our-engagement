@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>دعوة خطوبة — خالد &amp; آية</title>
+<meta name="description" content="دعوة حفل خطوبة خالد وآية">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Rakkas&family=Markazi+Text:wght@400;600;700&family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;500;600&family=Tajawal:wght@300;400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="gate-active">
+
+<div class="petal-layer" id="petalLayer" aria-hidden="true"></div>
+
+<!-- ============ ENVELOPE GATE ============ -->
+<div class="envelope-gate" id="envelopeGate">
+  <img class="floral floral--tl is-visible" src="assets/images/floral-cluster.svg" alt="">
+  <img class="floral floral--br is-visible" src="assets/images/floral-cluster.svg" alt="">
+
+  <div class="envelope" id="envelope">
+    <div class="envelope__shadow"></div>
+    <div class="envelope__body">
+      <div class="envelope__card"></div>
+      <div class="envelope__flap"></div>
+      <div class="envelope__seal">
+        <img src="assets/images/monogram.svg" alt="">
+      </div>
+    </div>
+  </div>
+
+  <p class="envelope__names">خالد &amp; آية</p>
+
+  <button class="open-btn" id="openBtn" type="button">
+    <span>افتح الدعوة</span>
+  </button>
+</div>
+
+<!-- ============ INVITATION ============ -->
+<div class="invitation" id="invitation">
+
+  <button class="sound-toggle" id="soundToggle" type="button" aria-label="تشغيل / إيقاف الموسيقى">
+    <svg id="soundIconOn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+      <path d="M4 9v6h4l5 4V5L8 9H4z"/>
+      <path d="M16.5 8.5a5 5 0 0 1 0 7"/>
+      <path d="M19 6a9 9 0 0 1 0 12"/>
+    </svg>
+    <svg id="soundIconOff" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="display:none;">
+      <path d="M4 9v6h4l5 4V5L8 9H4z"/>
+      <line x1="16" y1="9" x2="22" y2="15"/>
+      <line x1="22" y1="9" x2="16" y2="15"/>
+    </svg>
+  </button>
+
+  <!-- ============ SECTION 1 : COVER ============ -->
+  <section class="section cover" id="cover">
+    <img class="floral floral--tl" src="assets/images/floral-cluster.svg" alt="">
+    <img class="floral floral--tr" src="assets/images/floral-cluster.svg" alt="">
+    <img class="floral floral--bl" src="assets/images/floral-cluster.svg" alt="">
+    <img class="floral floral--br" src="assets/images/floral-cluster.svg" alt="">
+
+    <img class="cover__chandelier" src="assets/images/chandelier.svg" alt="">
+
+    <div class="cover__monogram-wrap">
+      <img class="cover__monogram" src="assets/images/monogram.svg" alt="شعار خالد وآية">
+    </div>
+
+    <div>
+      <p class="cover__names">
+        <span id="groomNameEn">خالد</span>
+        <span class="sep">|</span>
+        <span id="brideNameEn">آية</span>
+      </p>
+      <p class="cover__date" id="coverDate" dir="ltr">10.10.2026</p>
+
+      <div class="scroll-hint" id="scrollHint">
+        <span>مرر لأسفل</span>
+        <span class="scroll-hint__arrow"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SECTION 2 : MAIN INVITATION ============ -->
+  <section class="section main" id="mainInvite">
+    <img class="floral floral--tl" src="assets/images/floral-cluster.svg" alt="">
+    <img class="floral floral--tr" src="assets/images/floral-cluster.svg" alt="">
+
+    <h1 class="main__eyebrow reveal" id="eyebrow">نتشرف</h1>
+    <p class="main__sub reveal" id="subLine">بكل مودة و حب بدعوتكم لحضور</p>
+    <p class="main__occasion reveal" id="occasionLine">حفل خطوبة</p>
+
+    <div class="names-overlap reveal" id="namesBlock">
+      <span class="names-overlap__groom" id="groomName">خالد</span>
+      <span class="names-overlap__bride" id="brideName">آية</span>
+    </div>
+
+    <p class="main__dua reveal" id="duaLine">و ذلك بمشيئة الله تعالى</p>
+
+    <div class="details-col reveal" id="detailsBlock">
+
+      <div class="detail-item">
+        <span class="detail-item__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <rect x="3.5" y="5" width="17" height="15" rx="2"/>
+            <line x1="3.5" y1="9.5" x2="20.5" y2="9.5"/>
+            <line x1="8" y1="3" x2="8" y2="7"/>
+            <line x1="16" y1="3" x2="16" y2="7"/>
+          </svg>
+        </span>
+        <span class="detail-item__label">التاريخ</span>
+        <span class="detail-item__value" id="dateLine">السبت ١٠ أكتوبر ٢٠٢٦</span>
+      </div>
+
+      <span class="detail-sep"></span>
+
+      <div class="detail-item">
+        <span class="detail-item__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <circle cx="12" cy="12" r="8.5"/>
+            <path d="M12 7.5V12l3.2 2"/>
+          </svg>
+        </span>
+        <span class="detail-item__label">الوقت</span>
+        <span class="detail-item__value" id="timeLine">٨ مساءً</span>
+      </div>
+
+      <span class="detail-sep"></span>
+
+      <div class="detail-item">
+        <span class="detail-item__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/>
+            <circle cx="12" cy="10" r="2.4"/>
+          </svg>
+        </span>
+        <span class="detail-item__label">المكان</span>
+        <span class="detail-item__value" id="placeLine">قاعة المازا — أمام جامعة المنصورة</span>
+      </div>
+
+      <a class="maps-btn" id="mapsBtn" href="#" target="_blank" rel="noopener" style="display:none;">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/>
+          <circle cx="12" cy="10" r="2.5"/>
+        </svg>
+        <span>الموقع على الخريطة</span>
+      </a>
+    </div>
+
+    <div class="illustration-wrap reveal" id="illustrationBlock">
+      <img src="assets/images/couple-illustration.svg" alt="رسمة توضيحية للعروسين">
+    </div>
+
+    <img class="floral floral--bl" src="assets/images/floral-cluster.svg" alt="">
+    <img class="floral floral--br" src="assets/images/floral-cluster.svg" alt="">
+
+    <p class="footer-note">خالد &amp; آية</p>
+  </section>
+
+</div>
+
+<audio id="bgAudio" src="assets/audio/song.mp3" preload="auto" loop></audio>
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<svg viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="archGoldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c7a468"/>
+      <stop offset="100%" stop-color="#9c7c47"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ===== Floral arch ===== -->
+  <g id="arch">
+    <path d="M60,300 C 60,170 150,90 210,90 C 270,90 360,170 360,300"
+          fill="none" stroke="#8a9a7b" stroke-width="34" stroke-linecap="round" opacity="0.55"/>
+    <!-- greenery clumps along the arch -->
+    <g opacity="0.9">
+      <ellipse cx="70" cy="290" rx="20" ry="12" fill="#7c8c68" transform="rotate(20 70 290)"/>
+      <ellipse cx="65" cy="250" rx="20" ry="12" fill="#8a9a7b" transform="rotate(-10 65 250)"/>
+      <ellipse cx="80" cy="210" rx="20" ry="12" fill="#9aab86" transform="rotate(30 80 210)"/>
+      <ellipse cx="110" cy="165" rx="20" ry="12" fill="#7c8c68" transform="rotate(-20 110 165)"/>
+      <ellipse cx="150" cy="130" rx="20" ry="12" fill="#8a9a7b" transform="rotate(15 150 130)"/>
+      <ellipse cx="195" cy="112" rx="20" ry="12" fill="#9aab86" transform="rotate(-5 195 112)"/>
+      <ellipse cx="240" cy="115" rx="20" ry="12" fill="#7c8c68" transform="rotate(10 240 115)"/>
+      <ellipse cx="280" cy="135" rx="20" ry="12" fill="#8a9a7b" transform="rotate(-25 280 135)"/>
+      <ellipse cx="315" cy="170" rx="20" ry="12" fill="#9aab86" transform="rotate(20 315 170)"/>
+      <ellipse cx="340" cy="215" rx="20" ry="12" fill="#7c8c68" transform="rotate(-15 340 215)"/>
+      <ellipse cx="352" cy="255" rx="20" ry="12" fill="#8a9a7b" transform="rotate(10 352 255)"/>
+      <ellipse cx="355" cy="295" rx="20" ry="12" fill="#9aab86" transform="rotate(-10 355 295)"/>
+    </g>
+    <!-- cream/blush blooms -->
+    <g>
+      <circle cx="75" cy="270" r="12" fill="#f7ede0"/><circle cx="75" cy="270" r="6" fill="#e8c9c2"/>
+      <circle cx="95" cy="190" r="11" fill="#faf3ea"/><circle cx="95" cy="190" r="5.5" fill="#e8c9c2"/>
+      <circle cx="170" cy="120" r="12" fill="#f7ede0"/><circle cx="170" cy="120" r="6" fill="#e8c9c2"/>
+      <circle cx="250" cy="118" r="11" fill="#faf3ea"/><circle cx="250" cy="118" r="5.5" fill="#e8c9c2"/>
+      <circle cx="325" cy="192" r="12" fill="#f7ede0"/><circle cx="325" cy="192" r="6" fill="#e8c9c2"/>
+      <circle cx="345" cy="272" r="11" fill="#faf3ea"/><circle cx="345" cy="272" r="5.5" fill="#e8c9c2"/>
+    </g>
+    <!-- wine berry accents -->
+    <g fill="#7d2c3b">
+      <circle cx="82" cy="230" r="4"/><circle cx="88" cy="236" r="3.4"/><circle cx="76" cy="238" r="3"/>
+      <circle cx="130" cy="145" r="4"/><circle cx="136" cy="150" r="3.4"/><circle cx="124" cy="152" r="3"/>
+      <circle cx="215" cy="108" r="4"/><circle cx="221" cy="113" r="3.4"/><circle cx="209" cy="113" r="3"/>
+      <circle cx="300" cy="148" r="4"/><circle cx="306" cy="153" r="3.4"/><circle cx="294" cy="153" r="3"/>
+      <circle cx="338" cy="232" r="4"/><circle cx="344" cy="237" r="3.4"/><circle cx="332" cy="237" r="3"/>
+    </g>
+  </g>
+
+  <!-- ===== Candle stands ===== -->
+  <g id="candle-left">
+    <line x1="20" y1="330" x2="20" y2="400" stroke="url(#archGoldGrad)" stroke-width="3"/>
+    <line x1="6" y1="400" x2="34" y2="400" stroke="url(#archGoldGrad)" stroke-width="3"/>
+    <rect x="15" y="300" width="10" height="34" rx="2" fill="#f4ece0" stroke="#d8c7a8" stroke-width="0.8"/>
+    <ellipse cx="20" cy="298" rx="3" ry="5" fill="#c98a97"/>
+  </g>
+  <g id="candle-left-2">
+    <line x1="45" y1="345" x2="45" y2="400" stroke="url(#archGoldGrad)" stroke-width="2.5"/>
+    <line x1="34" y1="400" x2="56" y2="400" stroke="url(#archGoldGrad)" stroke-width="2.5"/>
+    <rect x="41" y="320" width="8" height="28" rx="2" fill="#f4ece0" stroke="#d8c7a8" stroke-width="0.8"/>
+    <ellipse cx="45" cy="318" rx="2.5" ry="4" fill="#c98a97"/>
+  </g>
+  <g id="candle-right">
+    <line x1="400" y1="330" x2="400" y2="400" stroke="url(#archGoldGrad)" stroke-width="3"/>
+    <line x1="386" y1="400" x2="414" y2="400" stroke="url(#archGoldGrad)" stroke-width="3"/>
+    <rect x="395" y="300" width="10" height="34" rx="2" fill="#f4ece0" stroke="#d8c7a8" stroke-width="0.8"/>
+    <ellipse cx="400" cy="298" rx="3" ry="5" fill="#c98a97"/>
+  </g>
+  <g id="candle-right-2">
+    <line x1="375" y1="345" x2="375" y2="400" stroke="url(#archGoldGrad)" stroke-width="2.5"/>
+    <line x1="364" y1="400" x2="386" y2="400" stroke="url(#archGoldGrad)" stroke-width="2.5"/>
+    <rect x="371" y="320" width="8" height="28" rx="2" fill="#f4ece0" stroke="#d8c7a8" stroke-width="0.8"/>
+    <ellipse cx="375" cy="318" rx="2.5" ry="4" fill="#c98a97"/>
+  </g>
+
+  <!-- ===== Loveseat / sofa ===== -->
+  <g id="sofa">
+    <rect x="95" y="368" width="230" height="16" rx="8" fill="#f2ece2" stroke="#d9cdb8" stroke-width="1"/>
+    <rect x="95" y="345" width="230" height="30" rx="14" fill="#faf6ee" stroke="#d9cdb8" stroke-width="1"/>
+    <rect x="90" y="330" width="18" height="55" rx="9" fill="#faf6ee" stroke="#d9cdb8" stroke-width="1"/>
+    <rect x="312" y="330" width="18" height="55" rx="9" fill="#faf6ee" stroke="#d9cdb8" stroke-width="1"/>
+    <rect x="100" y="384" width="10" height="16" fill="#c9bda6"/>
+    <rect x="310" y="384" width="10" height="16" fill="#c9bda6"/>
+  </g>
+
+  <!-- ===== Groom ===== -->
+  <g id="groom">
+    <!-- legs -->
+    <rect x="240" y="330" width="14" height="55" rx="5" fill="#6b6b6b"/>
+    <rect x="260" y="330" width="14" height="55" rx="5" fill="#5c5c5c"/>
+    <!-- torso -->
+    <path d="M228,270 C 228,250 246,240 258,240 C 270,240 288,250 288,270 L 286,335 L 232,335 Z" fill="#f6f1e6" stroke="#e2d9c6" stroke-width="1"/>
+    <!-- vest / collar detail -->
+    <path d="M258,240 L 250,262 L 258,275 L 266,262 Z" fill="#e7ddc9"/>
+    <line x1="258" y1="242" x2="258" y2="335" stroke="#e2d9c6" stroke-width="1"/>
+    <!-- belt -->
+    <rect x="230" y="326" width="56" height="7" fill="#4a4038"/>
+    <!-- arms -->
+    <path d="M228,255 C 216,265 212,285 216,305" fill="none" stroke="#f6f1e6" stroke-width="14" stroke-linecap="round"/>
+    <path d="M288,255 C 300,265 302,285 298,300" fill="none" stroke="#f6f1e6" stroke-width="14" stroke-linecap="round"/>
+    <!-- head -->
+    <circle cx="258" cy="215" r="24" fill="#e8b992"/>
+    <path d="M234,210 C 234,190 244,178 258,178 C 272,178 282,190 282,208 C 276,200 268,196 258,196 C 248,196 238,202 234,210 Z" fill="#2e2620"/>
+    <!-- neck -->
+    <rect x="250" y="234" width="16" height="12" fill="#e0ac86"/>
+  </g>
+
+  <!-- ===== Bride ===== -->
+  <g id="bride">
+    <!-- dress -->
+    <path d="M150,270 C 150,250 165,238 178,238 C 191,238 206,250 206,270 L 218,385 L 138,385 Z" fill="#faf6ee" stroke="#e2d9c6" stroke-width="1"/>
+    <path d="M178,238 L 178,385" stroke="#ecdfc9" stroke-width="1"/>
+    <!-- off-shoulder neckline -->
+    <path d="M156,252 C 165,260 191,260 200,252" fill="none" stroke="#e2d9c6" stroke-width="1.4"/>
+    <!-- arms -->
+    <path d="M154,258 C 142,270 140,292 148,308" fill="none" stroke="#e8b992" stroke-width="12" stroke-linecap="round"/>
+    <path d="M202,258 C 212,268 214,286 208,300" fill="none" stroke="#faf6ee" stroke-width="13" stroke-linecap="round"/>
+    <!-- bouquet -->
+    <g transform="translate(150,300)">
+      <circle cx="0" cy="0" r="7" fill="#7d2c3b"/>
+      <circle cx="8" cy="4" r="6" fill="#8f3345"/>
+      <circle cx="-7" cy="5" r="6" fill="#6a2130"/>
+      <circle cx="1" cy="9" r="6" fill="#7d2c3b"/>
+      <ellipse cx="0" cy="16" rx="10" ry="5" fill="#7c8c68"/>
+    </g>
+    <!-- hair (back layer, behind face) -->
+    <path d="M154,222 C 148,196 160,172 178,172 C 196,172 208,196 202,222
+             C 210,238 208,258 200,268 C 203,248 198,232 194,224
+             C 194,236 190,244 184,248 L 184,224
+             C 184,236 178,240 178,240 C 178,240 172,236 172,224
+             L 172,248 C 166,244 162,236 162,224
+             C 158,232 153,248 156,268 C 148,258 146,238 154,222 Z"
+          fill="#2e2620"/>
+    <!-- head -->
+    <circle cx="178" cy="213" r="23" fill="#e8b992"/>
+    <!-- hair front fringe -->
+    <path d="M155,208 C 158,190 167,178 178,178 C 189,178 199,190 201,207
+             C 194,199 186,195 178,195 C 170,195 162,199 155,208 Z"
+          fill="#2e2620"/>
+    <!-- neck -->
+    <rect x="170" y="232" width="16" height="12" fill="#e0ac86"/>
+  </g>
+</svg>
